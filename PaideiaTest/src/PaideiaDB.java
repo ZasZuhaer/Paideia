@@ -15,7 +15,7 @@ public class PaideiaDB implements IPaideiaDB {
         try {
             Class.forName("com.mysql.cj.jdbc.Driver"); // connecting to DriverManager for managing the establishment of
                                                        // connections
-            con = DriverManager.getConnection("jdbc:mysql://localhost:3306/paideiadb", "root", "javaproject2023"); // connecting
+            con = DriverManager.getConnection("jdbc:mysql://localhost:3306/paideiadb", "root", "YOUR_MYSQL_PASSWORD"); // connecting
                                                                                                                    // to
                                                                                                                    // the
                                                                                                                    // database
